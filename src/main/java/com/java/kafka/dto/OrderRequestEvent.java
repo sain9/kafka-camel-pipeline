@@ -15,8 +15,10 @@ import java.time.Instant;
 public class OrderRequestEvent {
 
     private String username;
+    private String orderId;
     private String paymentStatus;
     private String region;
+
     @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss", timezone = "Asia/Kolkata")
     private Instant timestamp;
 

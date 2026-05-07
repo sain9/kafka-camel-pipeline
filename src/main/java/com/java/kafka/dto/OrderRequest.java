@@ -8,6 +8,7 @@ import lombok.Setter;
 @Setter
 public class OrderRequest {
     private String username;
+    private String orderId;
     private String paymentStatus;
     private String region;
 }

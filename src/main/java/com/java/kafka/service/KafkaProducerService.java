@@ -22,6 +22,7 @@ public class KafkaProducerService {
         // 🔥 Mapping moved here
         OrderRequestEvent event = new OrderRequestEvent(
                 request.getUsername(),
+                request.getOrderId(),
                 request.getPaymentStatus(),
                 request.getRegion(),
                 Instant.now()
